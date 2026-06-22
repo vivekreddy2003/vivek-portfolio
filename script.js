@@ -278,10 +278,10 @@ function initTypewriter() {
   if (!textElement) return;
 
   const titles = [
-    "Full-Stack Web Apps.",
-    "Desktop Tools & Builders.",
-    "Security Sandboxes.",
-    "Client-Side Cryptography."
+    "Playwright Test Suites.",
+    "TypeScript Automation Pipelines.",
+    "Robust E2E Validation.",
+    "Quality Assurance Solutions."
   ];
 
   let titleIndex = 0;

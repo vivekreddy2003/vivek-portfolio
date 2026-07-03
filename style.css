@@ -921,9 +921,20 @@ section {
   height: 18px;
 }
 
-.detail-item span {
+.detail-item span, .detail-item a {
   font-size: 0.9rem;
   font-weight: 500;
+}
+
+.contact-link {
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.contact-link:hover {
+  color: var(--neon-cyan);
+  text-shadow: 0 0 8px rgba(6, 182, 212, 0.4);
 }
 
 .social-grid {

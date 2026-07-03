@@ -278,10 +278,10 @@ function initTypewriter() {
   if (!textElement) return;
 
   const titles = [
-    "Playwright Test Suites.",
-    "TypeScript Automation Pipelines.",
-    "Robust E2E Validation.",
-    "Quality Assurance Solutions."
+    "Automation Test Suites.",
+    "Python & TypeScript scripts.",
+    "REST API test coverage.",
+    "AI & Data Science models."
   ];
 
   let titleIndex = 0;

@@ -953,6 +953,11 @@ section {
   box-shadow: var(--shadow-cyan-glow);
 }
 
+.social-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
 /* Form Styles */
 .cyber-form {
   display: flex;
@@ -1110,14 +1115,8 @@ textarea.glass-input {
 
 /* Scroll reveal triggers */
 .scroll-reveal {
-  opacity: 0;
-  transform: translateY(30px);
-  transition: all 0.8s ease-out;
-}
-
-.scroll-reveal.revealed {
   opacity: 1;
-  transform: translateY(0);
+  transition: all 0.8s ease-out;
 }
 
 /* Certifications Section Styling */

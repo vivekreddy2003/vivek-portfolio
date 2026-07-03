@@ -146,14 +146,7 @@ function initBackgroundParticles() {
     mouse.y = null;
   });
 
-  // Handle window resizing
-  function resizeCanvas() {
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
-    initParticles();
-  }
-  window.addEventListener('resize', resizeCanvas);
-  resizeCanvas();
+
 
   // Particle constructor
   class Particle {
@@ -256,6 +249,15 @@ function initBackgroundParticles() {
       }
     }
   }
+
+  // Handle window resizing
+  function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    initParticles();
+  }
+  window.addEventListener('resize', resizeCanvas);
+  resizeCanvas();
 
   // Animation cycle loop
   function animate() {
